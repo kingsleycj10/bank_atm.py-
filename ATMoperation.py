@@ -55,6 +55,7 @@ else:
 
         elif Choice == "4":
              print("Thank you for Banking with us!")
+             exit()
     k
          
     
